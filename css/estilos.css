@@ -1,0 +1,71 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2f0ea;
+    color: #111111;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #111111;
+    color: white;
+    height: 400px;
+    padding: 60px;
+}
+
+h1 {
+    font-size: 80px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+p {
+    width: 70%;
+}
+
+section {
+    padding: 60px;
+}
+
+.experiencia {
+    background-color: rgb(216, 216, 216);
+}
+
+.actividad {
+    margin: 40px 0;
+}
+
+.info {
+    padding: 20px;
+}
+
+#cronograma {
+    background-color: #d9272e;
+    color: white;
+}
+
+.experiencia h3 {
+    font-size: 24px;
+}
+
+
+
+h2 + p {
+    margin-top: 10px;
+}
+
+h3 ~ p {
+    width: 60%;
+}
+
+footer {
+    background-color: #111111;
+    color: white;
+    padding: 40px;
+}
